@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\bin\Debug\net10.0\PoolCalculatorApp.exe
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\bin\Debug\net10.0\PoolCalculatorApp.deps.json
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\bin\Debug\net10.0\PoolCalculatorApp.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\bin\Debug\net10.0\PoolCalculatorApp.dll
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\bin\Debug\net10.0\PoolCalculatorApp.pdb
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.dll
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\refint\PoolCalculatorApp.dll
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.pdb
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\PoolCalculatorApp.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\PoolCalculatorApp\PoolCalculatorApp\obj\Debug\net10.0\ref\PoolCalculatorApp.dll
